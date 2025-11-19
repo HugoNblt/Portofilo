@@ -63,6 +63,11 @@
         <img src="images/inter.png" alt="Miniature Interview" >
         <div class="link"><a href="https://youtu.be/PQhZljCpnLw" target="_blank">Visiter</a></div>        
       </div>
+      <div class="proj3">
+        <h3 class="proj_titre">Séjour Erasmus</h3>
+        <img src="images/finland.png" alt="Miniature Erasmus" >
+        <div class="link"><a href="https://mmi24e14.mmi-troyes.fr/erasmus/index.php" target="_blank">Visiter</a></div>        
+      </div>
     </div>
 </article>
 
@@ -71,7 +76,7 @@
     <h1 class="propos_titre">A Propos de Moi</h1><br>
     <div class="proposcontent">
     <img src="images/profil.jpg" alt="Photo de Profil" id="pp">
-    <p id="presentation">Moi c'est Hugo NOBLOT, un étudiant en seconde année de BUT MMI. Je souhaite devenir Développeur Web Fullstack plus tard. J'expérimente constamment avec les langages Web afin d'élargir mes connaissances et de m'améliorer.</p>
+    <p id="presentation">Salut, moi c'est Hugo NOBLOT, je suis actuellement étudiant en seconde année de BUT MMI. Je souhaite devenir Développeur Web Fullstack plus tard. J'expérimente constamment avec les langages Web afin d'élargir mes connaissances et de m'améliorer.</p>
     <div id="competences">
       <p id="comp_titre">Compétences</p>
     <ul id="comp_list">
